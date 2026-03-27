@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Contact - Makky's Signatures | Get In Touch</title>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link rel="stylesheet" href="styles-optimized.css" />
+      <link
+         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+         rel="stylesheet"
+      />
+      <link
+         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+         rel="stylesheet"
+      />
+   </head>
+   <body>
+      <!-- Navigation -->
+      <nav class="navbar">
+         <div class="nav-container">
+            <div class="nav-logo">
+               <svg
+                  width="50"
+                  height="50"
+                  viewBox="0 0 100 100"
+                  xmlns="http://www.w3.org/2000/svg"
+               >
+                  <!-- Logo Circle Background -->
+                  <circle
+                     cx="50"
+                     cy="50"
+                     r="48"
+                     fill="none"
+                     stroke="#D4AF37"
+                     stroke-width="2"
+                  />
+                  <circle cx="50" cy="50" r="45" fill="#1a1a1a" />
+
+                  <!-- Stylized Fabric Threads -->
+                  <g stroke="#D4AF37" stroke-width="2" fill="none">
+                     <path d="M 30 50 Q 50 35 70 50" />
+                     <path d="M 30 50 Q 50 65 70 50" />
+                  </g>
+
+                  <!-- Central "M" with stylized threads -->
+                  <text
+                     x="50"
+                     y="62"
+                     font-family="Playfair Display"
+                     font-size="45"
+                     fill="#D4AF37"
+                     text-anchor="middle"
+                     font-weight="700"
+                  >
+                     M
+                  </text>
+
+                  <!-- Decorative dots -->
+                  <circle cx="35" cy="30" r="2" fill="#D4AF37" />
+                  <circle cx="65" cy="30" r="2" fill="#D4AF37" />
+               </svg>
+               <span class="brand-name">
+                  <span class="makky">Makky's</span>
+                  <span class="signatures">Signatures</span>
+               </span>
+            </div>
+            <ul class="nav-menu">
+               <li><a href="index.html" class="nav-link">Home</a></li>
+               <li><a href="about.html" class="nav-link">About</a></li>
+               <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+               <li><a href="magazines.html" class="nav-link">Magazine</a></li>
+               <li><a href="services.html" class="nav-link">Services</a></li>
+               <li>
+                  <a href="contact.html" class="nav-link active">Contact</a>
+               </li>
+            </ul>
+            <div class="hamburger">
+               <span class="bar"></span>
+               <span class="bar"></span>
+               <span class="bar"></span>
+            </div>
+         </div>
+      </nav>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact">
+         <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">
+               Ready to bring your fabric art vision to life? We'd love to hear
+               from you
+            </p>
+            <div class="contact-content">
+               <div class="contact-info">
+                  <div class="info-item">
+                     <i class="fas fa-phone-alt"></i>
+                     <div>
+                        <h3>Phone</h3>
+                        <p>+234 (0) 7052588577</p>
+                        <p>+234 (0) 8084296919</p>
+                        <small>Mon-Sat: 9AM-6PM WAT</small>
+                     </div>
+                  </div>
+                  <div class="info-item">
+                     <i class="fas fa-envelope"></i>
+                     <div>
+                        <h3>Email</h3>
+                        <p>nblessing124@gmail.com</p>
+                        <small>We respond quickly to all inquiries</small>
+                     </div>
+                  </div>
+                  <div class="info-item">
+                     <i class="fas fa-map-marker-alt"></i>
+                     <div>
+                        <h3>Showroom Location</h3>
+                        <p>512 Crisbel Street<br />Lagos, Lagos<br />Nigeria</p>
+                        <small>Open to the public</small>
+                     </div>
+                  </div>
+                  <div class="info-item">
+                     <i class="fas fa-clock"></i>
+                     <div>
+                        <h3>Business Hours</h3>
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                        <p>Saturday: 10:00 AM - 4:00 PM</p>
+                        <p>Sunday: Closed</p>
+                     </div>
+                  </div>
+                  <div class="social-links">
+                     <a
+                        href="#"
+                        class="social-btn"
+                        title="Follow us on Instagram"
+                        ><i class="fab fa-instagram"></i
+                     ></a>
+                     <a href="#" class="social-btn" title="Like us on Facebook"
+                        ><i class="fab fa-facebook-f"></i
+                     ></a>
+                     <a href="#" class="social-btn" title="Follow us on Twitter"
+                        ><i class="fab fa-twitter"></i
+                     ></a>
+                     <a href="#" class="social-btn" title="Pin with us"
+                        ><i class="fab fa-pinterest"></i
+                     ></a>
+                  </div>
+               </div>
+               <form class="contact-form" onsubmit="handleFormSubmit(event)">
+                  <input type="text" placeholder="Your Full Name" required />
+                  <input
+                     type="email"
+                     placeholder="Your Email Address"
+                     required
+                  />
+                  <input type="tel" placeholder="Your Phone Number" />
+                  <select required>
+                     <option value="">Select Service Type</option>
+                     <option value="custom">Custom Design</option>
+                     <option value="bulk">Bulk Order</option>
+                     <option value="consultation">Consultation</option>
+                     <option value="general">General Inquiry</option>
+                  </select>
+                  <input type="text" placeholder="Subject" required />
+                  <textarea
+                     placeholder="Tell us about your project or inquiry..."
+                     rows="6"
+                     required
+                  ></textarea>
+                  <button type="submit" class="btn btn-primary">
+                     <i class="fas fa-paper-plane"></i> Send Message
+                  </button>
+               </form>
+            </div>
+         </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="faq-section">
+         <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+               <div class="faq-item">
+                  <h3>How long does custom design take?</h3>
+                  <p>
+                     Custom designs typically take 2-4 weeks from concept
+                     approval to delivery, depending on complexity.
+                  </p>
+               </div>
+               <div class="faq-item">
+                  <h3>Do you ship nationwide?</h3>
+                  <p>
+                     Yes, we provide reliable shipping across Nigeria with
+                     tracking and insurance for all orders.
+                  </p>
+               </div>
+               <div class="faq-item">
+                  <h3>Can I return or exchange items?</h3>
+                  <p>
+                     We offer a 30-day return policy for unused items in
+                     original condition. Custom orders are final.
+                  </p>
+               </div>
+               <div class="faq-item">
+                  <h3>Do you offer alterations?</h3>
+                  <p>
+                     Yes, our expert tailors provide complimentary alterations
+                     for all purchases within 7 days.
+                  </p>
+               </div>
+               <div class="faq-item">
+                  <h3>What fabrics do you use?</h3>
+                  <p>
+                     We use authentic Nigerian fabrics including Ankara, Aso
+                     Oke, Adire, and imported premium materials.
+                  </p>
+               </div>
+               <div class="faq-item">
+                  <h3>How do I care for my fabric items?</h3>
+                  <p>
+                     We provide detailed care instructions with each purchase.
+                     Generally, hand wash or dry clean only.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+         <div class="container">
+            <p>&copy; @2026 Makky's Signatures. All rights reserved.</p>
+            <p class="footer-slogan">✨ Crafting Beauty with Every Thread ✨</p>
+         </div>
+      </footer>
+
+      <script src="script.js"></script>
+   </body>
+</html>
